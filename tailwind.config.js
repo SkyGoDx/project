@@ -2,11 +2,10 @@
 module.exports = {
   content: ['./src/**/*.{js,jsx,ts,tsx}'],
   presets: [require('nativewind/preset')],
+  corePlugins: {
+    aspectRatio: false,
+  },
   theme: {
-    aspectRatio: {
-      square: '1',
-      video: '1.77777777',
-    },
     extend: {
       colors: {
         brand: {
