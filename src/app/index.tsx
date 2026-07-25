@@ -279,7 +279,7 @@ const styles = StyleSheet.create({
     position: 'relative',
   },
   ambientContainer: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     overflow: 'hidden',
   },
   glowOrb1: {
