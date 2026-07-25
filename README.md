@@ -1,56 +1,43 @@
-# Welcome to your Expo app 👋
+# WhatsApp + Telegram Glassmorphic UI ⚡️
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A futuristic cross-platform React Native & Expo application built with **Tailwind CSS (NativeWind)**, **React Native UI**, and **Glassmorphism Design Systems**.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- **WhatsApp + Telegram Hybrid Aesthetic**:
+  - **WhatsApp**: Emerald & Teal glass chat bubbles, status rings, double blue checkmarks (`checkmark-done`), voice note playback with interactive waveform visualization.
+  - **Telegram**: Sky blue translucent cards, slide-out sidebar drawer, public broadcast channels, secret end-to-end encrypted chats, folder categories (`All`, `Personal`, `Work`, `Channels`).
+- **Glassmorphism Design Tokens**:
+  - Ambient background glowing orbs, frosted glass containers (`backdrop-filter: blur`), translucent input docks, floating glass pills.
+- **Interactive Messaging Experience**:
+  - Full screen / modal active chat window.
+  - Real-time message sending and interactive simulated auto-reply.
+  - Playable voice note audio waveform with speed toggling (`1x`, `1.5x`, `2x`).
+  - Interactive emoji reaction bar (`❤️`, `🔥`, `👍`, `😂`, `🚀`).
+  - Media & Attachment drawer (`Gallery`, `Camera`, `Document`, `Audio`, `Location`, `Poll`, `Contact`, `Secret Media`).
+- **Status & Story Viewer**:
+  - Top horizontal story bar with glowing status rings.
+  - Fullscreen glass story viewer with animated progress timer.
+- **Channels & Broadcast Feed**:
+  - Telegram discoverability feed for channels with join/subscribe actions.
+- **Calls Feed**:
+  - Audio and video call log history cards.
+- **Glass Settings & Theme Switcher**:
+  - Dynamic switching between **WhatsApp Emerald Glass**, **Telegram Sky Glass**, and **Cyber Glow Neon** themes.
 
+## 🚀 Getting Started
+
+1. Install dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. Start the development server (Web, iOS, Android):
    ```bash
-   npx expo start
+   npm run start
    ```
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+3. Export Web bundle:
+   ```bash
+   npx expo export --platform web
+   ```
